@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2218%22%20fill%3D%22%230b0b0d%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2222%22%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22none%22%20stroke%3D%22%23c8102e%22%20stroke-width%3D%227%22/%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%2228%22%20height%3D%2228%22%20fill%3D%22none%22%20stroke%3D%22%23c8102e%22%20stroke-width%3D%224%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Built Work | Animal Housing Solutions, Mayo FL</title>
+<meta name="description" content="Photo gallery of delivered builds by Animal Housing Solutions — custom dog kennels, kennel trailers, aviaries, coops, exotic enclosures and hog traps. Built in Mayo, Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#0b0b0d;--black2:#131316;--panel:#1a1a1e;--rule:#2a1c20;--rule2:#3d2a2f;--bone:#f1ecec;--dim:#a89ea1;--dim2:#7a6d71;--red:#c8102e;--red2:#e8213f}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--black);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;
+    background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);
+    background-size:44px 44px;background-attachment:fixed}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 34px}
+  @media(max-width:600px){.wrap{padding:0 20px}}
+  .strip{border-bottom:1px solid var(--rule2);background:rgba(11,11,13,.94);backdrop-filter:blur(6px);position:sticky;top:0;z-index:30}
+  .strip-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+  .brandwrap{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.1rem;letter-spacing:.07em;color:var(--bone);white-space:nowrap;line-height:1.05}
+  .brand em{font-style:normal;color:var(--red)}
+  .brand small{display:block;font-family:'IBM Plex Mono',monospace;font-size:.52rem;letter-spacing:.2em;color:var(--dim2);font-weight:400}
+  .backbtn{font-family:'IBM Plex Mono',monospace;font-size:.73rem;letter-spacing:.07em;border:1px solid var(--red);color:var(--red);text-decoration:none;padding:9px 15px;white-space:nowrap}
+  .backbtn:hover{background:var(--red);color:#0b0b0d}
+  .sheet-hd{display:flex;gap:14px;align-items:baseline;padding-top:50px;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.2em;color:var(--dim2);text-transform:uppercase}
+  .sheet-hd b{color:var(--red);font-weight:600}
+  .sheet-hd .line{flex:1;height:1px;background:var(--rule2)}
+  h1{font-size:clamp(2.4rem,7vw,5rem);margin:22px 0 14px}
+  h1 .hi{color:var(--red)}
+  .intro{color:var(--dim);max-width:64ch;font-size:1.05rem;margin-bottom:8px}
+  .hint{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--dim2);letter-spacing:.08em;margin-bottom:26px}
+  .cat-hd{display:flex;gap:14px;align-items:baseline;margin:46px 0 6px;font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+  .cat-hd .cat-nm{color:var(--red);font-weight:600}
+  .cat-hd .line{flex:1;height:1px;background:var(--rule2)}
+  .cat-hd .cat-ct{color:var(--dim2)}
+  .plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
+  .plate{border:1px solid var(--rule2);background:rgba(19,19,22,.6);padding:11px;cursor:pointer}
+  .plate:hover{border-color:var(--red)}
+  .plate img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule2)}
+  .plate .cap{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-top:10px;font-family:'IBM Plex Mono',monospace;font-size:.6rem;letter-spacing:.06em;text-transform:uppercase}
+  .plate .cap b{color:var(--bone);font-weight:500}
+  .plate .cap i{color:var(--red);font-style:normal}
+  .foot{border-top:1px solid var(--red);margin-top:70px;padding:22px 0 30px;font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--dim2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .foot a{color:inherit}
+  /* lightbox */
+  .lb{display:none;position:fixed;inset:0;z-index:100;background:rgba(11,11,13,.96);flex-direction:column;align-items:center;justify-content:center;padding:20px}
+  .lb.open{display:flex}
+  .lb img{max-width:92vw;max-height:76vh;border:1px solid var(--rule2);user-select:none}
+  .lb .lbcap{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bone);margin-top:16px;text-align:center}
+  .lb .lbcap i{color:var(--red);font-style:normal;margin-left:10px}
+  .lb .ctl{position:fixed;top:50%;transform:translateY(-50%);font-size:2.6rem;color:var(--bone);background:none;border:1px solid var(--rule2);width:54px;height:74px;cursor:pointer;font-family:'Barlow Condensed',sans-serif}
+  .lb .ctl:hover{border-color:var(--red);color:var(--red)}
+  .lb .prev{left:14px}.lb .next{right:14px}
+  .lb .close{position:fixed;top:16px;right:16px;font-size:1.1rem;color:var(--bone);background:none;border:1px solid var(--rule2);padding:10px 16px;cursor:pointer;font-family:'IBM Plex Mono',monospace;letter-spacing:.1em}
+  .lb .close:hover{border-color:var(--red);color:var(--red)}
+  .lb .count{position:fixed;top:26px;left:20px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--dim2);letter-spacing:.14em}
+  @media(max-width:640px){.lb .ctl{width:44px;height:60px;font-size:2rem}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <a class="brandwrap" href="index.html">
+      <img src="logo.jpg" alt="Animal Housing Solutions" style="height:40px;width:auto;border:1px solid var(--rule2)">
+      <span class="brand">Animal Housing <em>Solutions</em><small>Mayo, Florida</small></span>
+    </a>
+    <a class="backbtn mono" href="index.html">&larr; Back to Site</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="sheet-hd"><span>Sheet <b>A-8</b></span><span class="line"></span><span>Built Work — Full Gallery</span></div>
+  <h1>The work, <span class="hi">in steel.</span></h1>
+  <p class="intro">Every photograph here is a real build by Animal Housing Solutions — fabricated in Mayo, Florida, delivered, and in service. From brood pens to a 24-bay facility.</p>
+  <p class="hint">// Tap any plate to view full size &middot; arrows or swipe to move through the set</p>
+
+  <div class="cat-hd"><span class="cat-nm">Dog Kennels</span><span class="line"></span><span class="cat-ct">08 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(0)"><img src="g-01.jpg" alt="14-Bay Custom Kennel — Bird Dog Plantation" loading="lazy"><div class="cap"><b>14-Bay Custom Kennel — Bird Dog Plantation</b><i>G-01</i></div></div>
+    <div class="plate" onclick="openLb(1)"><img src="g-02.jpg" alt="14-Bay Custom Kennel — Interior" loading="lazy"><div class="cap"><b>14-Bay Custom Kennel — Interior</b><i>G-02</i></div></div>
+    <div class="plate" onclick="openLb(2)"><img src="g-03.jpg" alt="14-Bay Custom Kennel — Runs" loading="lazy"><div class="cap"><b>14-Bay Custom Kennel — Runs</b><i>G-03</i></div></div>
+    <div class="plate" onclick="openLb(3)"><img src="g-04.jpg" alt="4-Bay Kennel — Composite Floor, Auto Waterers & Feeders" loading="lazy"><div class="cap"><b>4-Bay Kennel — Composite Floor, Auto Waterers & Feeders</b><i>G-04</i></div></div>
+    <div class="plate" onclick="openLb(4)"><img src="g-05.jpg" alt="6-Bay Kennel Building" loading="lazy"><div class="cap"><b>6-Bay Kennel Building</b><i>G-05</i></div></div>
+    <div class="plate" onclick="openLb(5)"><img src="g-06.jpg" alt="3-Bay Kennel on Concrete" loading="lazy"><div class="cap"><b>3-Bay Kennel on Concrete</b><i>G-06</i></div></div>
+    <div class="plate" onclick="openLb(6)"><img src="g-07.jpg" alt="Standard 3-Bay Kennel" loading="lazy"><div class="cap"><b>Standard 3-Bay Kennel</b><i>G-07</i></div></div>
+    <div class="plate" onclick="openLb(7)"><img src="g-08.jpg" alt="Standard Brood Pen" loading="lazy"><div class="cap"><b>Standard Brood Pen</b><i>G-08</i></div></div>
+  </div>
+
+  <div class="cat-hd"><span class="cat-nm">Trailers</span><span class="line"></span><span class="cat-ct">02 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(8)"><img src="g-11.jpg" alt="Custom Dog Trailer — With Storage Box" loading="lazy"><div class="cap"><b>Custom Dog Trailer — With Storage Box</b><i>G-11</i></div></div>
+    <div class="plate" onclick="openLb(9)"><img src="g-12.jpg" alt="Custom Dog Trailer" loading="lazy"><div class="cap"><b>Custom Dog Trailer</b><i>G-12</i></div></div>
+  </div>
+
+  <div class="cat-hd"><span class="cat-nm">Birds & Aviaries</span><span class="line"></span><span class="cat-ct">13 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(10)"><img src="g-13.jpg" alt="20×24 Aviary — Seven Enclosures" loading="lazy"><div class="cap"><b>20×24 Aviary — Seven Enclosures</b><i>G-13</i></div></div>
+    <div class="plate" onclick="openLb(11)"><img src="g-14.jpg" alt="20×24 Aviary — 8×8 and 6×8 Bays" loading="lazy"><div class="cap"><b>20×24 Aviary — 8×8 and 6×8 Bays</b><i>G-14</i></div></div>
+    <div class="plate" onclick="openLb(12)"><img src="g-15.jpg" alt="20×24 Aviary — Interior" loading="lazy"><div class="cap"><b>20×24 Aviary — Interior</b><i>G-15</i></div></div>
+    <div class="plate" onclick="openLb(13)"><img src="g-16.jpg" alt="Pigeon Loft" loading="lazy"><div class="cap"><b>Pigeon Loft</b><i>G-16</i></div></div>
+    <div class="plate" onclick="openLb(14)"><img src="g-17.jpg" alt="Pigeon Loft — Detail" loading="lazy"><div class="cap"><b>Pigeon Loft — Detail</b><i>G-17</i></div></div>
+    <div class="plate" onclick="openLb(15)"><img src="g-18.jpg" alt="Standard Chicken Coop" loading="lazy"><div class="cap"><b>Standard Chicken Coop</b><i>G-18</i></div></div>
+    <div class="plate" onclick="openLb(16)"><img src="g-19.jpg" alt="20×40 Chicken Palace — Four Enclosures + Center Storage" loading="lazy"><div class="cap"><b>20×40 Chicken Palace — Four Enclosures + Center Storage</b><i>G-19</i></div></div>
+    <div class="plate" onclick="openLb(17)"><img src="g-20.jpg" alt="20×40 Chicken Palace" loading="lazy"><div class="cap"><b>20×40 Chicken Palace</b><i>G-20</i></div></div>
+    <div class="plate" onclick="openLb(18)"><img src="g-21.jpg" alt="Custom Coop with Hen House" loading="lazy"><div class="cap"><b>Custom Coop with Hen House</b><i>G-21</i></div></div>
+    <div class="plate" onclick="openLb(19)"><img src="g-22.jpg" alt="Custom Coop — Detail" loading="lazy"><div class="cap"><b>Custom Coop — Detail</b><i>G-22</i></div></div>
+    <div class="plate" onclick="openLb(20)"><img src="g-23.jpg" alt="Coop Build — Framing" loading="lazy"><div class="cap"><b>Coop Build — Framing</b><i>G-23</i></div></div>
+    <div class="plate" onclick="openLb(21)"><img src="g-24.jpg" alt="Coop Build — Enclosure" loading="lazy"><div class="cap"><b>Coop Build — Enclosure</b><i>G-24</i></div></div>
+    <div class="plate" onclick="openLb(22)"><img src="g-25.jpg" alt="Coop Build — Finished" loading="lazy"><div class="cap"><b>Coop Build — Finished</b><i>G-25</i></div></div>
+  </div>
+
+  <div class="cat-hd"><span class="cat-nm">Exotics & Small Animals</span><span class="line"></span><span class="cat-ct">07 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(23)"><img src="g-26.jpg" alt="2-Bay Cat Kennel" loading="lazy"><div class="cap"><b>2-Bay Cat Kennel</b><i>G-26</i></div></div>
+    <div class="plate" onclick="openLb(24)"><img src="g-27.jpg" alt="2-Bay Cat Kennel — Interior" loading="lazy"><div class="cap"><b>2-Bay Cat Kennel — Interior</b><i>G-27</i></div></div>
+    <div class="plate" onclick="openLb(25)"><img src="g-28.jpg" alt="Raccoon Enclosure" loading="lazy"><div class="cap"><b>Raccoon Enclosure</b><i>G-28</i></div></div>
+    <div class="plate" onclick="openLb(26)"><img src="g-29.jpg" alt="Raccoon Enclosure — Detail" loading="lazy"><div class="cap"><b>Raccoon Enclosure — Detail</b><i>G-29</i></div></div>
+    <div class="plate" onclick="openLb(27)"><img src="g-30.jpg" alt="Raccoon Enclosure — Access" loading="lazy"><div class="cap"><b>Raccoon Enclosure — Access</b><i>G-30</i></div></div>
+    <div class="plate" onclick="openLb(28)"><img src="g-31.jpg" alt="Custom Calf Tractor" loading="lazy"><div class="cap"><b>Custom Calf Tractor</b><i>G-31</i></div></div>
+    <div class="plate" onclick="openLb(29)"><img src="g-32.jpg" alt="Custom Calf Tractor — Detail" loading="lazy"><div class="cap"><b>Custom Calf Tractor — Detail</b><i>G-32</i></div></div>
+  </div>
+
+  <div class="cat-hd"><span class="cat-nm">Traps</span><span class="line"></span><span class="cat-ct">01 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(30)"><img src="g-33.jpg" alt="Heavy-Duty Hog Trap" loading="lazy"><div class="cap"><b>Heavy-Duty Hog Trap</b><i>G-33</i></div></div>
+  </div>
+
+  <div class="cat-hd"><span class="cat-nm">Facilities</span><span class="line"></span><span class="cat-ct">02 Plates</span></div>
+  <div class="plates">
+    <div class="plate" onclick="openLb(31)"><img src="g-09.jpg" alt="24-Bay Indoor/Outdoor Custom Facility" loading="lazy"><div class="cap"><b>24-Bay Indoor/Outdoor Custom Facility</b><i>G-09</i></div></div>
+    <div class="plate" onclick="openLb(32)"><img src="g-10.jpg" alt="24-Bay Custom Facility — Kennel Work" loading="lazy"><div class="cap"><b>24-Bay Custom Facility — Kennel Work</b><i>G-10</i></div></div>
+  </div>
+
+  <div class="foot">
+    <span>&copy; 2026 Animal Housing Solutions — All builds pictured are original work</span>
+    <span><a href="index.html#quote">Request a Quote</a></span>
+    <span>Website by <a href="https://proctorindustries.com">Proctor Industries</a></span>
+  </div>
+</div>
+
+<div class="lb" id="lb">
+  <span class="count" id="lbcount"></span>
+  <button class="close" onclick="closeLb()">CLOSE ×</button>
+  <button class="ctl prev" onclick="step(-1)">&#8249;</button>
+  <img id="lbimg" src="" alt="">
+  <div class="lbcap"><span id="lbcap"></span><i id="lbref"></i></div>
+  <button class="ctl next" onclick="step(1)">&#8250;</button>
+</div>
+
+<script>
+var G=[{"f": "g-01.jpg", "c": "14-Bay Custom Kennel \u2014 Bird Dog Plantation"}, {"f": "g-02.jpg", "c": "14-Bay Custom Kennel \u2014 Interior"}, {"f": "g-03.jpg", "c": "14-Bay Custom Kennel \u2014 Runs"}, {"f": "g-04.jpg", "c": "4-Bay Kennel \u2014 Composite Floor, Auto Waterers & Feeders"}, {"f": "g-05.jpg", "c": "6-Bay Kennel Building"}, {"f": "g-06.jpg", "c": "3-Bay Kennel on Concrete"}, {"f": "g-07.jpg", "c": "Standard 3-Bay Kennel"}, {"f": "g-08.jpg", "c": "Standard Brood Pen"}, {"f": "g-09.jpg", "c": "24-Bay Indoor/Outdoor Custom Facility"}, {"f": "g-10.jpg", "c": "24-Bay Custom Facility \u2014 Kennel Work"}, {"f": "g-11.jpg", "c": "Custom Dog Trailer \u2014 With Storage Box"}, {"f": "g-12.jpg", "c": "Custom Dog Trailer"}, {"f": "g-13.jpg", "c": "20\u00d724 Aviary \u2014 Seven Enclosures"}, {"f": "g-14.jpg", "c": "20\u00d724 Aviary \u2014 8\u00d78 and 6\u00d78 Bays"}, {"f": "g-15.jpg", "c": "20\u00d724 Aviary \u2014 Interior"}, {"f": "g-16.jpg", "c": "Pigeon Loft"}, {"f": "g-17.jpg", "c": "Pigeon Loft \u2014 Detail"}, {"f": "g-18.jpg", "c": "Standard Chicken Coop"}, {"f": "g-19.jpg", "c": "20\u00d740 Chicken Palace \u2014 Four Enclosures + Center Storage"}, {"f": "g-20.jpg", "c": "20\u00d740 Chicken Palace"}, {"f": "g-21.jpg", "c": "Custom Coop with Hen House"}, {"f": "g-22.jpg", "c": "Custom Coop \u2014 Detail"}, {"f": "g-23.jpg", "c": "Coop Build \u2014 Framing"}, {"f": "g-24.jpg", "c": "Coop Build \u2014 Enclosure"}, {"f": "g-25.jpg", "c": "Coop Build \u2014 Finished"}, {"f": "g-26.jpg", "c": "2-Bay Cat Kennel"}, {"f": "g-27.jpg", "c": "2-Bay Cat Kennel \u2014 Interior"}, {"f": "g-28.jpg", "c": "Raccoon Enclosure"}, {"f": "g-29.jpg", "c": "Raccoon Enclosure \u2014 Detail"}, {"f": "g-30.jpg", "c": "Raccoon Enclosure \u2014 Access"}, {"f": "g-31.jpg", "c": "Custom Calf Tractor"}, {"f": "g-32.jpg", "c": "Custom Calf Tractor \u2014 Detail"}, {"f": "g-33.jpg", "c": "Heavy-Duty Hog Trap"}];
+var i=0, lb=document.getElementById('lb');
+function show(){var g=G[i];document.getElementById('lbimg').src=g.f;document.getElementById('lbcap').textContent=g.c;document.getElementById('lbref').textContent=g.f.replace('.jpg','').toUpperCase();document.getElementById('lbcount').textContent=(i+1)+' / '+G.length;}
+function openLb(n){i=n;show();lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';}
+function step(d){i=(i+d+G.length)%G.length;show();}
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape')closeLb();});
+var tx=null;
+lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;});
+lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)step(dx<0?1:-1);tx=null;});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+</script>
+
+</body>
+</html>
